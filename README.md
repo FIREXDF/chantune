@@ -6,6 +6,8 @@
 
 Discord bot that plays your Navidrome music in voice channels. Single Go binary, no ffmpeg needed on the bot side.
 
+<img src="https://skillicons.dev/icons?i=go" />
+
 ## Setup
 
 1. Create a bot on the [Discord developer portal](https://discord.com/developers/applications). Turn **Public Bot off** (otherwise anyone can invite it and play your library) and **Message Content Intent on** (required to connect).
