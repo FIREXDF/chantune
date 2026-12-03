@@ -1,0 +1,4 @@
+/deploy.ps1
+/chantune
+*.exe
+*.env
